@@ -1,0 +1,1 @@
+BotCore 2 is a modular bot system designed for quicker and higher level development. It also includes features such as detailed logging, a comprehensive plugin system, and a consistent and easy to use Plugin API.
