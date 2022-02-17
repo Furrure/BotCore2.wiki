@@ -11,7 +11,7 @@ BotCore runs independently as a single python file, and requires nextcord (An au
 ## Folder Hierarchy
 ```
 YourBot
-├── Apps - Will be supported in the future - using the bot as a shell, running an application within this folder will pipe the │ │          input and output through here
+├── Apps - Will be supported in the future - using the bot as a shell, running an application within this folder will pipe the input and output through here
 ├── Extensions - Your plugins/extensions go here
 ├── Storage - This is where the bot/plugins store pickled objects for different scopes
 │   ├── BotStorage
